@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    /* background-color: rgb(30, 2, 52); */
+    background-image: linear-gradient(to right, rgb(33, 2, 76), rgb(4, 47, 177));
+    padding: 10px 0;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bolder;
+    font-family: "playwrite AU QLD" cursive;
+}
+
+nav ul {
+    display: flex;
+    gap: 17px;
+    align-items: center;
+}
+
+nav li {
+    list-style-type: none;
+    font-size: 17px;
+    font-family: roboto, sans-serif;
+}
+nav li a{
+    color: white;
+    text-decoration: none;
+}
+
+nav li a:hover{
+    color: rgb(141, 132, 220);
+    text-decoration: none;
+    transition: all 0.5s;
+
+}
+.button-container {
+    padding: 9px 0;
+}
+
+.btn {
+    background-color: rgb(59, 8, 132);
+    color: white;
+    padding: 7px 9px;
+    margin: 0 2px;
+    border: 2px solid purple;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bolder;
+    transition: all 2s;
+
+}
+
+.btn:hover{
+    background-color: rgb(59, 54, 200);
+}
+
+
+.project {
+    border-top: 2px solid rgb(136 165 246 / 25% ) ;
+    padding: 22px 100px;
+    font-family: roboto, sans-serif;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(to right, rgb(191, 191, 239), rgb(173, 233, 194));
+}
+
+.project-image img {
+    width: 40.5vw;
+    margin: 35px;
+    border-radius: 20px;
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    padding: 42px;
+}
+
+.project-info .text {
+    font-size: 27px;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+.project-info p {
+    padding: 12px 0;
+}
+
+.project-contact {
+    border-top: 2px solid rgb(136 165 246 / 25% ) ;
+    padding: 22px 100px;
+    font-family: roboto, sans-serif;
+    display: flex;
+    align-items: center;
+    background-image: linear-gradient(to right, rgb(191, 191, 239), rgb(173, 233, 194));
+}
+
+footer{
+    padding: 20px;
+    color: white;
+    background-color: rgb(19, 2, 44);
+    text-align: center;
+    font-family: roboto, sans-serif;
+}
